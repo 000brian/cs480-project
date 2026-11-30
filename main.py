@@ -48,9 +48,9 @@ if st.button("Add the player!"):
         session.commit()
 
 st.write("## 5. Search for player")
-name_input = st.text_input("Search for a player by name.")
+name_input_2 = st.text_input("Search for a player by name.")
 df5 = conn.query(
     "SELECT * FROM Player WHERE name LIKE :name;",
-    params={"name": f"%{name_input}%"},
+    params={"name": f"%{name_input_2}%"},
 )
 st.dataframe(df5)
