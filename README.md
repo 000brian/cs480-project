@@ -10,6 +10,7 @@ Start it up and configure the root user with a password using `mysql -u root -p`
 In MySQL, configure the database:
 ```
 mysql> CREATE DATABASE sports;
+mysql> USE sports;
 mysql> SOURCE {your path to this repo + sql/schema.sql}
 mysql> SOURCE {your path to this repo + sql/data.sql}
 ``` 
